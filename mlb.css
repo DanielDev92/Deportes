@@ -1,0 +1,135 @@
+.div{
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+body {
+    background-image: url('mlb.jpg');
+    background-size: cover;      /* Cubre toda la pantalla */
+    background-position: top center; /* Ajusta para que el contenido importante quede visible */
+    background-repeat: no-repeat;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.pie {
+   color: black;               /* Texto blanco */
+    text-align: center;         /* Texto centrado */
+    padding: 20px 0;            /* Espaciado vertical */
+    font-size: 14px;            /* Tamaño de texto pequeño */
+    position: fixed;            /* Fijo en pantalla */
+    bottom: 0;                 /* Pegado al borde inferior */
+    width: 100%;    
+}
+
+.botones button {
+    padding: 12px 25px;                     /* Tamaño cómodo */
+    border: 1px solid rgba(255,255,255,0.4); /* Borde semitransparente para resaltar */
+    border-radius: 50px;                    /* Forma de burbuja */
+    background-color: rgba(255,255,255,0.15); /* Fondo semitransparente estilo cristal */
+    color: black;                           /* Texto blanco */
+    cursor: pointer;                        /* Cursor de mano */
+    backdrop-filter: blur(5px);             /* Efecto de vidrio esmerilado */
+    transition: all 0.3s ease;              /* Animación suave */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Sombra flotante */
+    text-shadow: 0 0 5px rgba(0,0,0,0.6);   /* Hace que el texto resalte */
+}
+
+/* Efecto al pasar el mouse */
+.botones button:hover {
+    background-color: rgba(255,255,255,0.3); /* Más brillante al hover */
+    transform: scale(1.1);                  /* Crece suavemente */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* Sombra más profunda */
+    color: white;                           /* Mantiene el texto blanco */
+}
+
+.uni{
+    padding: 12px 25px;                     /* Tamaño cómodo */
+    border: 1px solid rgba(255,255,255,0.4); /* Borde semitransparente para resaltar */
+    border-radius: 50px;                    /* Forma de burbuja */
+    background-color: rgba(255,255,255,0.15); /* Fondo semitransparente estilo cristal */
+    color: black;                           /* Texto blanco */
+    cursor: pointer;                        /* Cursor de mano */
+    backdrop-filter: blur(5px);             /* Efecto de vidrio esmerilado */
+    transition: all 0.3s ease;              /* Animación suave */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Sombra flotante */
+    text-shadow: 0 0 5px rgba(0,0,0,0.6);
+}
+
+.Bo {
+    display: flex;                  /* Flexbox para alinear los botones */
+    justify-content: center;        /* Centra los botones horizontalmente */
+    align-items: center;            /* Centra los botones verticalmente */
+    height: 100vh;                  /* Ocupa toda la altura de la pantalla */
+    gap: 200px;                     /* Espacio entre los botones */
+
+    /* Tamaño de la burbuja */
+    width: 500px;
+    height: 500px;
+
+    /* Baja la burbuja desde la parte superior */
+    margin: 100px auto 0 auto;      /* Arriba 150px, centrada horizontalmente */
+
+    /* Fondo con efecto “glassmorphism” */
+    background: radial-gradient(
+        circle at top left,         /* Origen del degradado */
+        rgba(255,255,255,0.25),     /* Parte clara */
+        rgba(255,255,255,0.05) 70%  /* Parte más oscura */
+    );
+
+    border-radius: 50%;             /* Convierte el contenedor en un círculo */
+    border: 2px solid rgba(255,255,255,0.2); /* Borde translúcido */
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);    /* Sombra flotante */
+}
+
+/* =========================
+   BOTONES DENTRO DE LA BURBUJA
+========================= */
+.Bo button {
+    padding: 15px 40px;             /* Tamaño del botón */
+    font-size: 18px;                 /* Tamaño de texto */
+    color: black;                    /* Texto blanco */
+    background: white (221, 223, 226, 0.85);/* Fondo azul semitransparente */
+    border: none;                    /* Sin borde */
+    border-radius: 50px;             /* Forma de píldora */
+    cursor: pointer;                 /* Cursor de mano */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Sombra */
+    transition: all 0.3s ease;       /* Animación suave al interactuar */
+    text-shadow: 0 0 5px rgba(0,0,0,0.6);   /* Hace que el texto resalte */
+}
+
+/* =========================
+   EFECTO HOVER EN BOTONES
+========================= */
+.Bo button:hover {
+    background: rgba(0,86,179,0.95); /* Color más oscuro al pasar el mouse */
+    transform: translateY(-5px);     /* Botón se eleva ligeramente */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5); /* Sombra más fuerte */
+}
+.cont{
+    display: flex;
+    margin-top: 100px;
+    gap:400px;
+}
+
+.eq > p{
+    margin-left: 50px;
+}
+
+.eq > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.nl > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    margin-left: -40px;
+}
